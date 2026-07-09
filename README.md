@@ -5,7 +5,7 @@
 
 ## Data availability
 
-The QuantumPioneer datasets are available for download from the Zenodo record [10.5281/zenodo.20060606](https://doi.org/10.5281/zenodo.20060606).
+The QuantumPioneer datasets are available for download from the Zenodo record [10.5281/zenodo.20060606](https://doi.org/10.5281/zenodo.20060606). The fitted Abraham LSER model details are available at [10.5281/zenodo.21271179](https://doi.org/10.5281/zenodo.21271179).
 
 ## Data provenance
 
