@@ -1,11 +1,30 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/quantumpioneer_database_darksky.png">
-  <img alt="QuantumPioneer Database" src="images/quantumpioneer_database_daylight.png">
+  <source media="(prefers-color-scheme: dark)" srcset="images/quantumpioneer_database_darksky.png" width="50%">
+  <img alt="QuantumPioneer Database" src="images/quantumpioneer_database_daylight.png" width="50%">
 </picture>
+
+## QuantumPioneer
+
+An open-access, reaction-centered quantum chemistry database for small organic molecules, focused on peroxyl-mediated hydrogen atom transfer (HAT) reactions and the corresponding homolytic bond dissociation reactions.
+
+Publication: Wu et al. _QuantumPioneer: Scalable Generation of Quantum Chemical Data for Solution-Phase Hydrogen Transfer Reactions._ Journal of the American Chemical Society (2026). DOI: [10.1021/jacs.6c10371](https://doi.org/10.1021/jacs.6c10371).
+
+```bibtex
+@article{QuantumPioneer2026,
+  title   = {{QuantumPioneer}: Scalable Generation of Quantum Chemical Data for Solution-Phase Hydrogen Transfer Reactions},
+  author  = {Wu, Haoyang and Zheng, Jonathan W. and Pang, Hao-Wei and Kao, Yu-Chi and Zalte, Akshat Shirish and Abreu, Charlles R. A. and Ibrahim, Emad Al and Biswas, Sayandeep and Byun, Chansup and Burns, Jackson W. and Cao, Chuangchuang and Chung, Yunsie and Dong, Xiaorui and Doner, Anna C. and Kepner, Jeremy and Koo, Bonhyeok and Li, Shih-Cheng and Menon, Angiras and Milechin, Lauren and Morgan, Nathan and Moreno Sader, Kariana and Spiekermann, Kevin and Vermeire, Florence and Wang, Bryan and Kraft, Markus and Coley, Connor W. and Green, William H.},
+  journal = {Journal of the American Chemical Society},
+  year    = {2026},
+  month   = aug,
+  doi     = {10.1021/jacs.6c10371}
+}
+```
 
 ## Data availability
 
-The QuantumPioneer datasets are available for download from the Zenodo record [10.5281/zenodo.20060606](https://doi.org/10.5281/zenodo.20060606). The fitted Abraham LSER model details are available at [10.5281/zenodo.21271179](https://doi.org/10.5281/zenodo.21271179).
+The QuantumPioneer datasets are available for download from Zenodo at [10.5281/zenodo.20060606](https://doi.org/10.5281/zenodo.20060606).
+
+The fitted Abraham LSER model details are available at [10.5281/zenodo.21271179](https://doi.org/10.5281/zenodo.21271179).
 
 ## Data provenance
 
